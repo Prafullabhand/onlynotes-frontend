@@ -1,0 +1,6 @@
+@"
+node_modules/
+dist/
+.vite/
+.env
+"@ | Out-File -Encoding UTF8 .gitignore
